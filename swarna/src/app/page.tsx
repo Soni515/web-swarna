@@ -18,24 +18,32 @@ export default function Home() {
     { img: "/grad2.jpg", title: "Graduation UNY" },
   ];
 
+  const [activeNav, setActiveNav] = useState("home");
+
   return (
     <div className="overflow-hidden min-h-screen">
       {/* Navigation Bar */}
       <div className="flex justify-between mt-5">
         <div className="flex justify-center items-center font-Montserrat font-bold mr-40 fixed top-0 left-0 w-full z-50">
           <ul className="flex justify-center items-center my-10 max-w-2xl rounded-[15] shadow-xl">
-            <button className="mx-3 my-1 py-1 px-4 bg-[#FED64B] rounded-[10] inset-shadow-md inset-shadow-black cursor-pointer">Home</button>
-            <button className="mx-3 my-1 py-1 px-2 cursor-pointer">About Us</button>
-            <button className="mx-3 my-1 py-1 px-2 cursor-pointer">Services</button>
-            <button className="mx-3 my-1 py-1 px-2 cursor-pointer">Gallery</button>
+            <a href="#home" className="mx-3 my-1 py-1 px-4 hover:scale-110 transition-transform duration-100 ease-in-out cursor-pointer">
+              Home
+            </a>
+            <a href="#about" className="mx-3 my-1 py-1 px-2 hover:scale-110 transition-transform duration-100 ease-in-out cursor-pointer">
+              About Us
+            </a>
+            <a href="#services" className="mx-3 my-1 py-1 px-2 hover:scale-110 transition-transform duration-100 ease-in-out cursor-pointer">
+              Services
+            </a>
+            <a href="#gallery" className="mx-3 my-1 py-1 px-2 hover:scale-110 transition-transform duration-100 ease-in-out cursor-pointer">
+              Gallery
+            </a>
           </ul>
-        </div>
-        <div>
         </div>
       </div>
 
       {/* Hero */}
-      <div className="pt-20 flex justify-center items-center">
+      <div id="home" className="pt-20 flex justify-center items-center">
         <div className="relative">
           <img src="/Logo.png" alt="" className="absolute left-[-14cm] top-[-2cm] w-[90px]" />
           <img src="/vscode.png" alt="" className="absolute left-[-5cm] w-[142px] rotate-[6rad] pointer-events-none select-none" />
@@ -53,14 +61,14 @@ export default function Home() {
             <h1 className="flex justify-center items-center text-8xl font-bold text-[#FEC11C] text-shadow-lg/20 tracking-[-11px] z-40">SWARNA WORKS</h1>
             <h1 className="flex justify-end text-right w-190 text-6xl">One Agency, <br />Thousand Solution</h1>
             <div className="flex justify-end w-190">
-              <button className="mt-4 p-2 px-9 bg-[#FED64B] font-Montserrat font-bold text-xl rounded-full shadow-md hover:shadow-lg cursor-pointer">Get Started</button>
+              <a href="#services" className="mt-4 p-2 px-9 bg-[#FED64B] font-Montserrat font-bold text-xl rounded-full shadow-md hover:shadow-lg cursor-pointer">Get Started</a>
             </div>
           </div>
         </div>
       </div>
 
       {/* About Us */}
-      <div className="bg-[#F8A108] w-full mt-115 pt-30 overflow-hidden">
+      <div id="about" className="bg-[#F8A108] w-full mt-115 pt-30 overflow-hidden">
         <div className="flex flex-row justify-center mt-10">
           <div className="relative inline-block">
             <img src="/circleSubtract2.png" alt="" className="absolute -top-[300px] left-[-600px] w-[15cm] pointer-events-none select-none" />
@@ -140,7 +148,7 @@ export default function Home() {
       </div>
 
       {/* Pricing */}
-      <div className="flex justify-center items-center">
+      <div id="services" className="flex justify-center items-center">
         <div className="absolute top-[1920px]">
           <h1 className="left-[12%] top-[4%] text-[230px] font-bold text-[#F8A108] z-20">
             Get an Offer
@@ -304,7 +312,7 @@ export default function Home() {
       </div>
 
       {/* Recent Project */}
-      <div className="bg-[#F8A108] w-full min-h-screen">
+      <div id="gallery" className="bg-[#F8A108] w-full min-h-screen">
         <div className="flex justify-center">
           <p className="mt-20 text-7xl font-bold text-white">Our Recent Project</p>
         </div>
